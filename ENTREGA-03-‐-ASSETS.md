@@ -5,3 +5,6 @@
 ### ESCENARIO CONFIGURABILIDAD
 
 ![apps_no_monoliticas-FUNCIONAL_MODULO_PROPIEDADES (2)](https://github.com/danierazome/propiedades-alpes-rassa-2024/assets/124007154/f3fcecff-8a79-4260-a9d5-f7e96097d765)
+
+### ESCENARIO ESCALABILIDAD
+![app_nativas-VISTA_DESPLIEGUE_UNO](https://github.com/danierazome/propiedades-alpes-rassa-2024/assets/124007154/a1cbc693-0ef6-49cd-b714-29e37ec6cbbb)
