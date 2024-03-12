@@ -79,5 +79,5 @@ En lugar de simplemente refinar los diagramas de arquitectura presentados en las
 ## Assets
 ### [Colección de Postman](https://github.com/danierazome/propiedades-alpes-rassa-2024/files/14569593/NO-MONOLITerazICAS.postman_collection.json)
 
-### [Video-Entrega](https://drive.google.com/file/d/121nn-PobkwL9cRwJG8CgFi_LOQUyW4Z1/view?usp=sharing)
+### [Video-Entrega](https://drive.google.com/file/d/1hcoGl1X8Fi9-47BeYz1q0YokXsqvn5Sh/view?usp=sharing)
 
