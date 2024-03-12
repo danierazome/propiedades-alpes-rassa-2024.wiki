@@ -1,3 +1,8 @@
+# Vista funcional de la solucion
+![entrega_final_d_c_c](https://github.com/danierazome/propiedades-alpes-rassa-2024/assets/124007154/cfaf1f07-6ba4-4d38-adb7-ef5a30dcd774)
+
+
+
 # Conclusiones sobre los Beneficios de los Escenarios de Calidad para el Proyecto Propiedades de los Andes (PDA)
 El proyecto Propiedades de los Andes (PDA) ha experimentado una serie de beneficios notables al implementar una variedad de escenarios de calidad destinados a mejorar la **disponibilidad, escalabilidad y configurabilidad del sistema**. Estos beneficios se han materializado gracias a la adopción de metodologías avanzadas como Design Driven Domain, sagas, microservicios, arquitectura orientada a eventos, patrones de repositorio, inyección de dependencias, fábricas, autoescalado en infraestructura cloud y despliegue multi región.
 
