@@ -1,6 +1,9 @@
 # Vista funcional de la solucion
 ![entrega_final_d_c_c](https://github.com/danierazome/propiedades-alpes-rassa-2024/assets/124007154/cfaf1f07-6ba4-4d38-adb7-ef5a30dcd774)
 
+# Vista despliegue
+![app_nativas-Copy of VISTA_DESPLIEGUE](https://github.com/danierazome/propiedades-alpes-rassa-2024/assets/124007154/cf8f1e30-8cd2-4db3-abf4-25c3e4797b25)
+
 
 
 # Conclusiones sobre los Beneficios de los Escenarios de Calidad para el Proyecto Propiedades de los Andes (PDA)
