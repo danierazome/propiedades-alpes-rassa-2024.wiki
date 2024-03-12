@@ -76,3 +76,8 @@ Configurabilidad: La modularidad inherente de la arquitectura de microservicios 
 
 En lugar de simplemente refinar los diagramas de arquitectura presentados en las entregas anteriores, se optó por un enfoque complementario. Desde la tercera entrega, se contemplaron los puntos de vista de la arquitectura con los servicios básicos planificados. En esta última entrega, se ha completado el panorama al incluir los servicios adicionales que se desarrollaron posteriormente. Este enfoque más integral permite una comprensión más completa de la arquitectura final del sistema, mostrando cómo ha evolucionado y ampliado a lo largo del proyecto. Es importante destacar que esta inclusión de nuevos servicios refleja la adaptabilidad y flexibilidad del diseño inicial, permitiendo la incorporación de funcionalidades adicionales de manera coherente con la visión general del proyecto. En resumen, el diagrama de contexto final representa una instantánea completa y actualizada de la arquitectura de Propiedades de los Andes, reflejando su desarrollo continuo y su capacidad para satisfacer las necesidades cambiantes del negocio.
 
+## Assets
+### [Colección de Postman](https://github.com/danierazome/propiedades-alpes-rassa-2024/files/14569593/NO-MONOLITerazICAS.postman_collection.json)
+
+### [Video-Entrega](https://drive.google.com/file/d/121nn-PobkwL9cRwJG8CgFi_LOQUyW4Z1/view?usp=sharing)
+
