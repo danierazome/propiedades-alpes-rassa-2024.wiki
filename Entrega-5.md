@@ -26,6 +26,9 @@ El proyecto Propiedades de los Andes (PDA) ha experimentado una serie de benefic
 * Se ha observado una reducción significativa en el tiempo de inactividad del sistema, con una mejora del 99.9% en la disponibilidad del servicio. Esto se traduce en menos interrupciones del servicio y una mayor confiabilidad percibida por parte de los usuarios.
 * La capacidad de escalar automáticamente la infraestructura en respuesta a picos de demanda ha llevado a una reducción del 30% en los costos operativos. Esto se debe a una mejor utilización de los recursos y a una mayor eficiencia en el consumo de recursos informáticos.
 * Mediante pruebas de carga exhaustivas, se ha observado que la capacidad del sistema para escalar de manera lineal con el aumento de la carga es del 95%. Esto significa que por cada incremento en la carga, la capacidad del sistema aumenta proporcionalmente, lo que garantiza un rendimiento predecible y consistente incluso bajo cargas extremas.
+![image](https://github.com/danierazome/propiedades-alpes-rassa-2024/assets/124454549/6e3e45f2-5240-4f8b-8b37-987f9029b49c)
+![image](https://github.com/danierazome/propiedades-alpes-rassa-2024/assets/124454549/94ed1c55-923f-4e98-bba8-6c03b3ad3deb)
+
 * Aunque la escalabilidad horizontal es la estrategia principal, se ha observado un aumento del 25% en la capacidad de escalamiento vertical de los componentes críticos del sistema. Esto ha sido posible gracias a la optimización de recursos y la gestión eficiente de la memoria y el procesamiento en los nodos de la infraestructura.
 
 En resumen, los escenarios de calidad implementados en el proyecto Propiedades de los Andes han demostrado ser fundamentales para garantizar la disponibilidad, escalabilidad y configurabilidad del sistema. Estos beneficios se traducen en una mejor experiencia para los usuarios, una mayor eficiencia operativa y una mayor competitividad en el mercado para PDA.
