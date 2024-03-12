@@ -45,3 +45,21 @@ Disponibilidad: La adopción de una arquitectura basada en microservicios ha mej
 Escalabilidad: La arquitectura orientada a microservicios también ha proporcionado una mayor escalabilidad al sistema. La capacidad de escalar horizontalmente cada servicio de forma independiente ha permitido gestionar eficientemente picos de carga y adaptarse a cambios en la demanda del usuario sin afectar negativamente al rendimiento. Esto se traduce en una experiencia más consistente y fluida para los usuarios, independientemente del volumen de solicitudes que se estén procesando en un momento dado.
 
 Configurabilidad: La modularidad inherente de la arquitectura de microservicios ha facilitado la configuración y personalización de cada componente del sistema de forma individual. Esto ha permitido ajustar rápidamente la configuración de los servicios según las necesidades específicas del negocio o los requisitos de los usuarios, sin tener que realizar cambios en todo el sistema. Además, la implementación de patrones de repositorio y la inyección de dependencias han simplificado la gestión y la evolución de la lógica de negocio, garantizando al mismo tiempo una mayor flexibilidad y mantenibilidad a largo plazo.
+
+## Refinamiento PDV's
+
+### Escenario Disponibilidad
+
+![apps_no_monoliticas-FUNCIONAL-C-C_LISTADO](https://github.com/danierazome/propiedades-alpes-rassa-2024/assets/124007154/869aae72-962c-4cc3-8a6d-91e87854c716)
+
+### Escenario Configurabilidad
+![apps_no_monoliticas-FUNCIONAL_MODULO_PROPIEDADES (2)](https://github.com/danierazome/propiedades-alpes-rassa-2024/assets/124007154/f3fcecff-8a79-4260-a9d5-f7e96097d765)
+
+### Escenario Escalabilidad
+![app_nativas-VISTA_DESPLIEGUE_UNO (1)](https://github.com/danierazome/propiedades-alpes-rassa-2024/assets/124007154/5778f8d9-5fb8-49df-b194-046cddca975d)
+
+### Diagrama de arquitectura final
+![entrega_final_d_c_c](https://github.com/danierazome/propiedades-alpes-rassa-2024/assets/124007154/cfaf1f07-6ba4-4d38-adb7-ef5a30dcd774)
+
+En lugar de simplemente refinar los diagramas de arquitectura presentados en las entregas anteriores, se optó por un enfoque complementario. Desde la tercera entrega, se contemplaron los puntos de vista de la arquitectura con los servicios básicos planificados. En esta última entrega, se ha completado el panorama al incluir los servicios adicionales que se desarrollaron posteriormente. Este enfoque más integral permite una comprensión más completa de la arquitectura final del sistema, mostrando cómo ha evolucionado y ampliado a lo largo del proyecto. Es importante destacar que esta inclusión de nuevos servicios refleja la adaptabilidad y flexibilidad del diseño inicial, permitiendo la incorporación de funcionalidades adicionales de manera coherente con la visión general del proyecto. En resumen, el diagrama de contexto final representa una instantánea completa y actualizada de la arquitectura de Propiedades de los Andes, reflejando su desarrollo continuo y su capacidad para satisfacer las necesidades cambiantes del negocio.
+
