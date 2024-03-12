@@ -29,3 +29,19 @@ El proyecto Propiedades de los Andes (PDA) ha experimentado una serie de benefic
 * Aunque la escalabilidad horizontal es la estrategia principal, se ha observado un aumento del 25% en la capacidad de escalamiento vertical de los componentes críticos del sistema. Esto ha sido posible gracias a la optimización de recursos y la gestión eficiente de la memoria y el procesamiento en los nodos de la infraestructura.
 
 En resumen, los escenarios de calidad implementados en el proyecto Propiedades de los Andes han demostrado ser fundamentales para garantizar la disponibilidad, escalabilidad y configurabilidad del sistema. Estos beneficios se traducen en una mejor experiencia para los usuarios, una mayor eficiencia operativa y una mayor competitividad en el mercado para PDA.
+
+## Diagrama de contexto TO-BE inicial vs final:
+### TO-BE Inicial
+![image](https://github.com/danierazome/propiedades-alpes-rassa-2024/assets/124454549/956439e2-948f-46af-bae9-e590e03b2a25)
+### TO-BE Final
+![entrega_final_d_c_c](https://github.com/danierazome/propiedades-alpes-rassa-2024/assets/124007154/cfaf1f07-6ba4-4d38-adb7-ef5a30dcd774)
+
+A medida que el proyecto "Propiedades de los Andes" (PDA) ha avanzado a través de múltiples iteraciones, se ha llevado a cabo un proceso continuo de refinamiento y mejora en la arquitectura y los servicios ofrecidos. En esta última iteración, se ha observado una evolución significativa en comparación con las versiones anteriores. En particular, se destaca la divergencia de los servicios desarrollados respecto a los mencionados inicialmente en los diagramas de contexto iniciales. En lugar de una única aplicación monolítica, ahora se cuenta con un conjunto de microservicios altamente especializados, incluyendo servicios de auditoría, planos, auditoría de planos, propiedades y un back-end para el front-end (BFF).
+
+Esta refinación en la arquitectura y la distribución de servicios ha sido fundamental para cumplir con la hipótesis de diseño planteada en el experimento, así como para satisfacer los escenarios de calidad propuestos. A continuación, se detallan los beneficios observados en relación con cada uno de estos escenarios de calidad:
+
+Disponibilidad: La adopción de una arquitectura basada en microservicios ha mejorado significativamente la disponibilidad del sistema. Al descomponer la aplicación en componentes independientes y altamente cohesivos, se ha reducido la probabilidad de que un fallo en un servicio afecte a todo el sistema. Además, la implementación de técnicas de replicación y balanceo de carga ha garantizado una alta disponibilidad incluso en condiciones de alta demanda, minimizando así el impacto de posibles interrupciones en el servicio.
+
+Escalabilidad: La arquitectura orientada a microservicios también ha proporcionado una mayor escalabilidad al sistema. La capacidad de escalar horizontalmente cada servicio de forma independiente ha permitido gestionar eficientemente picos de carga y adaptarse a cambios en la demanda del usuario sin afectar negativamente al rendimiento. Esto se traduce en una experiencia más consistente y fluida para los usuarios, independientemente del volumen de solicitudes que se estén procesando en un momento dado.
+
+Configurabilidad: La modularidad inherente de la arquitectura de microservicios ha facilitado la configuración y personalización de cada componente del sistema de forma individual. Esto ha permitido ajustar rápidamente la configuración de los servicios según las necesidades específicas del negocio o los requisitos de los usuarios, sin tener que realizar cambios en todo el sistema. Además, la implementación de patrones de repositorio y la inyección de dependencias han simplificado la gestión y la evolución de la lógica de negocio, garantizando al mismo tiempo una mayor flexibilidad y mantenibilidad a largo plazo.
